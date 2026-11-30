@@ -1,17 +1,22 @@
-## 👤 About the Developer
-- **Nama:** Rozak Subagja
-- **Role:** Roblox Luau Programmer  
-- **Email:** Babehbhinay31@gmail.com
-- **CV:** [Download CV (PDF)](https://drive.google.com/file/d/1Z5-IZraEJA6CvJuy5nZkjJP_XZvoW13O/view?usp=drive_link)
-- **Game:** [Thangkuban Expedition](https://www.roblox.com/id/games/110963911512584/Ekspedisi-Thangkuban)
-# Thangkuban Expedition - Technical Portfolio
+# Thangkuban Expedition — Technical Portfolio
 
-> **Role:** Lead Programmer  
+> **Role:** Solo Developer / Lead Luau Programmer  
 > **Platform:** Roblox (Luau)  
-> **Genre:** Mountain Climbing / Expedition Simulation  
+> **Genre:** Multiplayer Survival Adventure & Mountain Expedition  
+> **Traction:** **6M+ Visits** (Original 2023 Release) · **177.3K+ Visits** (Upgraded Relaunch) · **11,200+ Community Members**  
 > **Players:** Multiplayer (up to 30 per server)  
-> **Data Layer:** ProfileService + DataStore  
-> **Anti-Cheat:** Server-authoritative with Discord webhook logging  
+> **Data Layer:** ProfileService (Session Locking) + DataStoreService  
+> **Anti-Cheat:** 7+ Layer Server-Authoritative with Discord Webhook Logging  
+
+## Developer Profile
+
+- **Name:** Rozak Subagja (`babehbhinay`)
+- **Role:** Roblox Game Developer (Lua / Luau & Roblox Studio)
+- **Live Game:** [Ekspedisi Thangkuban on Roblox](https://www.roblox.com/games/110963911512584/Ekspedisi-Thangkuban)
+- **Roblox Community:** [B VERSE (11,200+ Members)](https://www.roblox.com/communities/6909582)
+- **Related Showcase:** [Lembah Kunti [Horror] — Multi-Place Co-op Horror Portfolio](https://github.com/babehbhinay/LembahKunti-Portfolio)
+- **LinkedIn:** [linkedin.com/in/babeh-bhinay-296647447](https://www.linkedin.com/in/babeh-bhinay-296647447)
+- **Email:** `babehbhinay31@gmail.com`
 
 ---
 
@@ -588,9 +593,8 @@ StarterPlayer/StarterPlayerScripts/
 
 ## License
 
-This portfolio documentation is provided for technical showcase purposes. The game code itself is proprietary.
+The MIT License in this repository applies to this public documentation showcase. The full production game source code remains proprietary.
 
 ---
 
-*Generated as a Roblox portfolio package. All code examples are extracted from the live production game.*
-]]
+*Technical portfolio documentation for Ekspedisi Thangkuban (Roblox). All systems and metrics reflect live production architecture.*
