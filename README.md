@@ -13,9 +13,10 @@
 - **Name:** Rozak Subagja (`babehbhinay`)
 - **Role:** Roblox Game Developer (Lua / Luau & Roblox Studio)
 - **Live Game:** [Ekspedisi Thangkuban on Roblox](https://www.roblox.com/games/110963911512584/Ekspedisi-Thangkuban)
+- **Playable Ads Portfolio:** [babehbhinay.github.io](https://babehbhinay.github.io/)
 - **Roblox Community:** [B VERSE (11,200+ Members)](https://www.roblox.com/communities/6909582)
 - **Related Showcase:** [Lembah Kunti [Horror] — Multi-Place Co-op Horror Portfolio](https://github.com/babehbhinay/LembahKunti-Portfolio)
-- **LinkedIn:** [linkedin.com/in/babeh-bhinay-296647447](https://www.linkedin.com/in/babeh-bhinay-296647447)
+- **LinkedIn:** [linkedin.com/in/rozak-subagja-296647447](https://www.linkedin.com/in/rozak-subagja-296647447)
 - **Email:** `babehbhinay31@gmail.com`
 
 ---
